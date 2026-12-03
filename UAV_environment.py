@@ -221,7 +221,7 @@ class UAV_Env(gym.Env):
         plt.title('AI-assisted UAV Placement')
         plt.legend()
         plt.savefig("result.png")
-        # plt.show()
+        plt.show()
         plt.close()
 
 
